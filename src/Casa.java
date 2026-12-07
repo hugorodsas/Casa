@@ -1,10 +1,11 @@
 public class Casa {
+    //Creamos la variable y el constructor
     private String direccion;
 
     public Casa(String direccion) {
         this.direccion = direccion;
     }
-
+    //Creamso la clase no estatica anidada Habitacion
     public class Habitacion {
         private String nombre;
 
@@ -17,7 +18,7 @@ public class Casa {
             System.out.println("Direccion de la casa: " + direccion);
         }
     }
-
+    //Creamos la clase estatica anidad Constructora
     public static class Constructora {
         private String nombre;
 
